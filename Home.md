@@ -3,10 +3,12 @@
 
 CardiacRecorder Project Details:
 
-|  Heading |  Heading |
+# Team Members
+
+|   |Maimuna Chowdhury   |Mahmuda Afrin Tuli
 |-----------------|-----------------|
-| Row 1, Column 1 | Row 1, Column 2 | 
-| Row 2, Column 1 | Row 2, Column 2 | 
+| Roll:1907013 | Roll:1907019| 
+| Github:Maimuna-Chowdhury | Github:afrintuli| 
 
 
 
