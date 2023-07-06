@@ -36,6 +36,12 @@ CardiacRecorder Project Details:
 
 
 
+## Project Video
+
+[Project Video](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/projectVideo.mp4)
+
+
+
 
 
 
