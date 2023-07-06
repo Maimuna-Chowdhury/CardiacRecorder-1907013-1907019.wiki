@@ -23,13 +23,8 @@ CardiacRecorder Project Details:
 
 ## UI Tests:
 
-[SignUp UI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/signup.mp4)
+[UI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/wiki/UI-Test)
 
-
-[LoginUI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/login.mp4)
-
-
-[Store UI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/store.mp4)
 
 ## Unit Test
 
