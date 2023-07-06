@@ -7,3 +7,4 @@
 |  Unit Test| Store Record UI test|
 |  UI Mockup| UML Diagram|
 |  Wiki| Readme|
+|  Javadoc| Javadoc|
