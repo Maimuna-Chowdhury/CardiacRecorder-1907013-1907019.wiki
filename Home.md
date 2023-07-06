@@ -32,7 +32,8 @@ CardiacRecorder Project Details:
 [Store UI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/store.mp4)
 
 ## Unit Test
-[Unit Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/unit%20test.mkv)
+
+[Unit Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/wiki/Unit-Testing)
 
 
 
