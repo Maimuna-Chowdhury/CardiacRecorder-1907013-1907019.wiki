@@ -11,7 +11,10 @@ CardiacRecorder Project Details:
   | Github:Maimuna-Chowdhury | Github:afrintuli| 
 
 ## Important Links 
-https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/1907019/UML%20Diagram.png
+[UML Diagram](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/1907019/UML%20Diagram.png)
+
+
+[UI Mockup](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/wiki/Ui-Mockup)
 
 
 
