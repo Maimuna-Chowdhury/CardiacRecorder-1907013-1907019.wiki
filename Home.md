@@ -1,4 +1,4 @@
-# Welcome to the CardiacRecorder-1907013-1907019 wiki!****
+# Welcome to the CardiacRecorder-1907013-1907019 wiki!
 
 
 CardiacRecorder Project Details:
@@ -15,6 +15,25 @@ CardiacRecorder Project Details:
 
 
 [UI Mockup](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/wiki/Ui-Mockup)
+
+[JavaDoc](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/RecordList.html)
+
+
+## UI Tests:
+
+[SignUp UI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/signup.mp4)
+
+
+[LoginUI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/login.mp4)
+
+
+[Store UI Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/store.mp4)
+
+## Unit Test
+[Unit Test](https://github.com/Maimuna-Chowdhury/CardiacRecorder-1907013-1907019/blob/master/unit%20test.mkv)
+
+
+
 
 
 
